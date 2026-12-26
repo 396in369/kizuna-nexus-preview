@@ -35,8 +35,8 @@
       "id": "creative-ip",
       "name_ja": "クリエイティブIP",
       "name_en": "Creative IP",
-      "desc_ja": "音楽・映像・物語のIPを創造し、ブランドとして育てます（WalT / AI.To.Human）。",
-      "desc_en": "Original music, video and story IP, grown as brands (WalT / AI.To.Human)."
+      "desc_ja": "音楽・映像・物語のIPを創造し、ブランドとして育てます（WalT / SkyVisiOn）。",
+      "desc_en": "Original music, video and story IP, grown as brands (WalT / SkyVisiOn)."
     }
   ],
   "projects": [
@@ -56,7 +56,7 @@
     },
     {
       "id": "artist",
-      "name": "ARTIST — WalT / AI.To.Human",
+      "name": "ARTIST — WalT / SkyVisiOn",
       "status": "active",
       "desc_ja": "音楽IPの制作・公開・配信を行うアーティスト活動。",
       "desc_en": "Music IP creation, release and distribution."
