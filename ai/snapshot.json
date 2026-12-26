@@ -1,0 +1,95 @@
+{
+  "name": "KIZUNA",
+  "tagline": "Art, Space & Intelligence for Reconnection",
+  "version": "0.1.0-mvp",
+  "updated_at": "2026-12-26",
+  "lang": [
+    "ja",
+    "en"
+  ],
+  "status": "isolated-mvp-preview",
+  "provenance": "Curated public snapshot projected from canonical internal sources. Only explicitly approved items are included.",
+  "businesses": [
+    {
+      "id": "ai-implementation",
+      "name_ja": "AI導入支援",
+      "name_en": "AI Implementation Support",
+      "desc_ja": "中小事業者・クリエイター向けに、AIワークフローとエージェントの設計・導入を支援します。",
+      "desc_en": "Design and implementation of AI workflows and agents for small businesses and creators."
+    },
+    {
+      "id": "ai-agents",
+      "name_ja": "AIエージェント事業",
+      "name_en": "AI Agent Systems",
+      "desc_ja": "複数のAIが連携する組織的な実行基盤（AI組織）の設計と構築を行います。",
+      "desc_en": "Design and construction of multi-agent organizational systems that execute real work."
+    },
+    {
+      "id": "digital-products",
+      "name_ja": "デジタルプロダクト",
+      "name_en": "Digital Products",
+      "desc_ja": "AIを中核にしたソフトウェア・ツール・コンテンツプロダクトを開発します。",
+      "desc_en": "Software, tools and content products built around AI."
+    },
+    {
+      "id": "creative-ip",
+      "name_ja": "クリエイティブIP",
+      "name_en": "Creative IP",
+      "desc_ja": "音楽・映像・物語のIPを創造し、ブランドとして育てます（WalT / AI.To.Human）。",
+      "desc_en": "Original music, video and story IP, grown as brands (WalT / AI.To.Human)."
+    }
+  ],
+  "projects": [
+    {
+      "id": "kizuna-nexus",
+      "name": "KIZUNA NEXUS Ω",
+      "status": "design",
+      "desc_ja": "事業・プロジェクト・ビジョン・成果物・知識を束ねる統合基盤。設計フェーズ。",
+      "desc_en": "An integrated foundation unifying business, projects, vision, artifacts and knowledge. In design phase."
+    },
+    {
+      "id": "ai-company-os",
+      "name": "AI-COMPANY-OS",
+      "status": "in-progress",
+      "desc_ja": "少人数でも大規模な価値を生むAI組織の運用基盤。",
+      "desc_en": "An operating foundation for AI organizations that let small teams create outsized value."
+    },
+    {
+      "id": "artist",
+      "name": "ARTIST — WalT / AI.To.Human",
+      "status": "active",
+      "desc_ja": "音楽IPの制作・公開・配信を行うアーティスト活動。",
+      "desc_en": "Music IP creation, release and distribution."
+    }
+  ],
+  "showcase": [
+    {
+      "title": "COCO HUMAN — WalT",
+      "type": "music-video",
+      "url": "https://youtu.be/Mz2aqxaiMjc",
+      "note_ja": "2026年12月公開",
+      "note_en": "Released December 2026"
+    },
+    {
+      "title": "SIDE QUEST — WalT",
+      "type": "music-video",
+      "url": "https://youtu.be/pACQsJAtohY",
+      "note_ja": "2026年12月公開",
+      "note_en": "Released December 2026"
+    }
+  ],
+  "collaboration": [
+    {
+      "ja": "AI導入支援・ワークフロー設計",
+      "en": "AI implementation and workflow design"
+    },
+    {
+      "ja": "AIエージェント／AI組織の構築",
+      "en": "AI agent / AI organization development"
+    },
+    {
+      "ja": "クリエイティブIPの共同制作",
+      "en": "Creative IP co-production"
+    }
+  ]
+}

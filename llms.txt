@@ -1,0 +1,4 @@
+# KIZUNA
+> Art, Space & Intelligence for Reconnection. Public overview of the KIZUNA brand: AI implementation support, AI agent systems, digital products and creative IP.
+
+This file is an optional guide for LLM crawlers. The canonical read-only mirror of this site's public data is ai/snapshot.json and ai/snapshot.md. Only publicly approved items are included.
